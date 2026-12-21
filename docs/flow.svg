@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" font-family="Inter,system-ui,sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0b7a6e"/><stop offset="1" stop-color="#14b8a6"><animate attributeName="stop-color" values="#14b8a6;#0e9484;#14b8a6" dur="4s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<rect width="1080" height="300" fill="#0a2e2a"/>
+<text x="40" y="48" fill="#eafffb" font-size="24" font-weight="700">Medallion Lakehouse + RAG</text>
+<text x="40" y="72" fill="#8fd8cc" font-size="14">data flows bronze to gold, answers come back with citations</text>
+<line x1="212.0" y1="144.0" x2="247.0" y2="144.0" stroke="#2b5a54" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></line>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" path="M212.0,144.0 L247.0,144.0"/></circle>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.5s" repeatCount="indefinite" path="M212.0,144.0 L247.0,144.0"/></circle>
+<line x1="419.0" y1="144.0" x2="454.0" y2="144.0" stroke="#2b5a54" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></line>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.35s" repeatCount="indefinite" path="M419.0,144.0 L454.0,144.0"/></circle>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.85s" repeatCount="indefinite" path="M419.0,144.0 L454.0,144.0"/></circle>
+<line x1="626.0" y1="144.0" x2="661.0" y2="144.0" stroke="#2b5a54" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></line>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.7s" repeatCount="indefinite" path="M626.0,144.0 L661.0,144.0"/></circle>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" path="M626.0,144.0 L661.0,144.0"/></circle>
+<line x1="833.0" y1="144.0" x2="868.0" y2="144.0" stroke="#2b5a54" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></line>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="1.0499999999999998s" repeatCount="indefinite" path="M833.0,144.0 L868.0,144.0"/></circle>
+<circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="1.5499999999999998s" repeatCount="indefinite" path="M833.0,144.0 L868.0,144.0"/></circle>
+<rect x="40.0" y="96" width="172" height="96" fill="#0f3d37" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-width" values="2;5;2" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></rect>
+<circle cx="58.0" cy="120" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.5s" begin="0.0s" repeatCount="indefinite"/></circle>
+<text x="72.0" y="126" fill="#eafffb" font-size="17" font-weight="700">BRONZE</text>
+<text x="58.0" y="154" fill="#bfe6df" font-size="13">raw orders</text>
+<text x="58.0" y="174" fill="#8fd8cc" font-size="12">+ lineage</text>
+<rect x="247.0" y="96" width="172" height="96" fill="#0f3d37" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-width" values="2;5;2" dur="3.5s" begin="0.7s" repeatCount="indefinite"/></rect>
+<circle cx="265.0" cy="120" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.5s" begin="0.7s" repeatCount="indefinite"/></circle>
+<text x="279.0" y="126" fill="#eafffb" font-size="17" font-weight="700">SILVER</text>
+<text x="265.0" y="154" fill="#bfe6df" font-size="13">clean · dedupe</text>
+<text x="265.0" y="174" fill="#8fd8cc" font-size="12">quarantine bad rows</text>
+<rect x="454.0" y="96" width="172" height="96" fill="#0f3d37" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-width" values="2;5;2" dur="3.5s" begin="1.4s" repeatCount="indefinite"/></rect>
+<circle cx="472.0" cy="120" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.5s" begin="1.4s" repeatCount="indefinite"/></circle>
+<text x="486.0" y="126" fill="#eafffb" font-size="17" font-weight="700">GOLD</text>
+<text x="472.0" y="154" fill="#bfe6df" font-size="13">revenue aggregates</text>
+<text x="472.0" y="174" fill="#8fd8cc" font-size="12">Parquet + DuckDB</text>
+<rect x="661.0" y="96" width="172" height="96" fill="#0f3d37" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-width" values="2;5;2" dur="3.5s" begin="2.0999999999999996s" repeatCount="indefinite"/></rect>
+<circle cx="679.0" cy="120" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.5s" begin="2.0999999999999996s" repeatCount="indefinite"/></circle>
+<text x="693.0" y="126" fill="#eafffb" font-size="17" font-weight="700">RAG</text>
+<text x="679.0" y="154" fill="#bfe6df" font-size="13">TF-IDF retrieval</text>
+<text x="679.0" y="174" fill="#8fd8cc" font-size="12">citations</text>
+<rect x="868.0" y="96" width="172" height="96" fill="#0f3d37" stroke="url(#g)" stroke-width="2"><animate attributeName="stroke-width" values="2;5;2" dur="3.5s" begin="2.8s" repeatCount="indefinite"/></rect>
+<circle cx="886.0" cy="120" r="5" fill="#2dd4bf"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.5s" begin="2.8s" repeatCount="indefinite"/></circle>
+<text x="900.0" y="126" fill="#eafffb" font-size="17" font-weight="700">ASK</text>
+<text x="886.0" y="154" fill="#bfe6df" font-size="13">FastAPI /ask</text>
+<text x="886.0" y="174" fill="#8fd8cc" font-size="12">Pages demo</text>
+<text x="40" y="248" fill="#8fd8cc" font-size="13">GitHub Actions refreshes the pipeline daily 08:00 IST</text>
+<circle cx="40" cy="272" r="4" fill="#2dd4bf"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="54" y="277" fill="#bfe6df" font-size="13">live on GitHub Pages, no paid API key</text></svg>

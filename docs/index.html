@@ -23,9 +23,22 @@
   .ask{display:flex;gap:10px} .ask input{flex:1;padding:13px 14px;border:1px solid var(--line);font-size:15px}
   .ask button{background:var(--teal);color:#fff;border:0;padding:0 22px;font-weight:600;cursor:pointer}
   #answer{margin-top:14px;line-height:1.6} .cite{color:var(--muted);font-size:13px;margin-top:8px}
-  .flow{display:flex;gap:0;flex-wrap:wrap;margin-top:6px}
-  .step{background:var(--card);border:1px solid var(--line);padding:14px 18px;font-size:14px}
-  .step b{color:var(--teal)} .arrow{align-self:center;padding:0 8px;color:var(--muted)}
+  .flow{display:flex;gap:0;flex-wrap:nowrap;margin-top:6px;align-items:stretch}
+  .step{flex:1;background:var(--card);border:1px solid var(--line);padding:14px 16px;font-size:14px;transition:border-color .35s,box-shadow .35s,transform .35s}
+  @media (max-width:760px){.flow{flex-wrap:wrap}.step{flex:1 1 40%}.arrow{display:none}}
+  .step b{color:var(--teal)} .step .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c7ddd9;margin-right:7px;transition:background .35s}
+  .step.active{border-color:var(--teal2);box-shadow:0 0 0 2px rgba(14,148,132,.25);transform:translateY(-3px)}
+  .step.active .dot{background:var(--teal2);animation:pulse 1s infinite}
+  .arrow{position:relative;align-self:center;flex:none;width:34px;height:3px;margin:0 4px;background:repeating-linear-gradient(90deg,var(--teal2) 0 6px,transparent 6px 12px);animation:dash 1s linear infinite}
+  .arrow i{position:absolute;top:-3.5px;left:0;width:10px;height:10px;border-radius:50%;background:var(--teal2);animation:travel 1.6s linear infinite}
+  @keyframes dash{to{background-position:12px 0}} @keyframes travel{to{left:calc(100% - 10px)}}
+  @keyframes pulse{50%{opacity:.35}} @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{width:0}} @keyframes sheen{to{background-position:200% 0}}
+  header{background:linear-gradient(110deg,#0a2e2a,#0d4a42,#0a2e2a);background-size:200% 100%;animation:sheen 9s linear infinite}
+  .card{animation:rise .6s both} .grid .card:nth-child(2){animation-delay:.08s}.grid .card:nth-child(3){animation-delay:.16s}
+  .grid .card:nth-child(4){animation-delay:.24s}.grid .card:nth-child(5){animation-delay:.32s}.grid .card:nth-child(6){animation-delay:.4s}
+  .bar i{animation:grow 1.1s ease-out both}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
   footer{color:var(--muted);font-size:13px;padding:0 0 40px}
 </style>
 </head>
@@ -42,11 +55,12 @@
 <main class="wrap">
   <div class="grid" id="kpis"></div>
   <h2>How it runs</h2>
-  <div class="flow">
-    <div class="step"><b>Bronze</b><br>raw orders + lineage</div><span class="arrow">→</span>
-    <div class="step"><b>Silver</b><br>clean · dedupe · quarantine</div><span class="arrow">→</span>
-    <div class="step"><b>Gold</b><br>revenue aggregates</div><span class="arrow">→</span>
-    <div class="step"><b>RAG</b><br>answers with citations</div>
+  <div class="flow" id="flow">
+    <div class="step"><span class="dot"></span><b>Bronze</b><br>raw orders + lineage</div><span class="arrow"><i></i></span>
+    <div class="step"><span class="dot"></span><b>Silver</b><br>clean · dedupe · quarantine</div><span class="arrow"><i></i></span>
+    <div class="step"><span class="dot"></span><b>Gold</b><br>revenue aggregates</div><span class="arrow"><i></i></span>
+    <div class="step"><span class="dot"></span><b>RAG</b><br>answers with citations</div><span class="arrow"><i></i></span>
+    <div class="step"><span class="dot"></span><b>Ask</b><br>question in, cited answer out</div>
   </div>
   <h2>Revenue by category (gold layer)</h2>
   <div class="card" id="chart"></div>
@@ -105,6 +119,13 @@ async function ask() {
         `<div class="cite">Sources: gold layer demo data · company docs</div>`
       : "No matching information in the knowledge base.";
   }
+}
+// animated flow: highlight stages in sequence, data dots travel the arrows
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const steps = [...document.querySelectorAll("#flow .step")];
+  let i = 0;
+  const tick = () => { steps.forEach((s, j) => s.classList.toggle("active", j === i)); i = (i + 1) % steps.length; };
+  tick(); setInterval(tick, 950);
 }
 document.getElementById("go").onclick = ask;
 document.getElementById("q").addEventListener("keydown", e => e.key === "Enter" && ask());

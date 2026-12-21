@@ -10,6 +10,8 @@ No paid API key needed anywhere.
 
 **Live demo:** https://pronoob-dev.github.io/medallion-lakehouse-rag/
 
+![Animated flow: bronze to silver to gold to RAG to ask](docs/flow.svg)
+
 ![Demo](docs/banner.svg)
 
 ## Architecture
