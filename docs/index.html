@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medallion Lakehouse + Enterprise RAG</title>
+<style>
+  :root{--bg:#f4f7f7;--card:#fff;--ink:#10201f;--muted:#5a6d6b;--teal:#0b7a6e;--teal2:#0e9484;--line:#dbe6e4}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:#0a2e2a;color:#eafffb;padding:44px 24px 36px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1{margin:0 0 10px;font-size:34px;letter-spacing:-.02em} header p{color:#bfe6df;max-width:680px;line-height:1.55;margin:0}
+  .badges{margin-top:18px;display:flex;gap:8px;flex-wrap:wrap}
+  .badge{border:1px solid #2b5a54;padding:5px 10px;font-size:12px;color:#c9f2ea}
+  main{padding:28px 0 56px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);padding:20px}
+  .card .label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .card .value{font-size:30px;font-weight:700;margin-top:6px}
+  h2{font-size:19px;margin:34px 0 14px}
+  .bar-row{display:grid;grid-template-columns:120px 1fr 130px;gap:12px;align-items:center;margin:9px 0;font-size:14px}
+  .bar{height:16px;background:#e3efec}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--teal2))}
+  .ask{display:flex;gap:10px} .ask input{flex:1;padding:13px 14px;border:1px solid var(--line);font-size:15px}
+  .ask button{background:var(--teal);color:#fff;border:0;padding:0 22px;font-weight:600;cursor:pointer}
+  #answer{margin-top:14px;line-height:1.6} .cite{color:var(--muted);font-size:13px;margin-top:8px}
+  .flow{display:flex;gap:0;flex-wrap:wrap;margin-top:6px}
+  .step{background:var(--card);border:1px solid var(--line);padding:14px 18px;font-size:14px}
+  .step b{color:var(--teal)} .arrow{align-self:center;padding:0 8px;color:var(--muted)}
+  footer{color:var(--muted);font-size:13px;padding:0 0 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Medallion Lakehouse + Enterprise RAG</h1>
+  <p>A data pipeline that runs on GitHub itself. Bronze, silver and gold layers over
+     e-commerce orders, data-quality checks on every run, and a RAG knowledge base
+     answering questions over the gold layer with citations.</p>
+  <div class="badges"><span class="badge">Python</span><span class="badge">Medallion ETL</span>
+  <span class="badge">Parquet + DuckDB</span><span class="badge">FastAPI</span>
+  <span class="badge">RAG</span><span class="badge">GitHub Actions</span></div>
+</div></header>
+<main class="wrap">
+  <div class="grid" id="kpis"></div>
+  <h2>How it runs</h2>
+  <div class="flow">
+    <div class="step"><b>Bronze</b><br>raw orders + lineage</div><span class="arrow">→</span>
+    <div class="step"><b>Silver</b><br>clean · dedupe · quarantine</div><span class="arrow">→</span>
+    <div class="step"><b>Gold</b><br>revenue aggregates</div><span class="arrow">→</span>
+    <div class="step"><b>RAG</b><br>answers with citations</div>
+  </div>
+  <h2>Revenue by category (gold layer)</h2>
+  <div class="card" id="chart"></div>
+  <h2>Ask the knowledge base</h2>
+  <div class="card">
+    <div class="ask">
+      <input id="q" value="Which category has the highest revenue?" aria-label="Question">
+      <button id="go">Ask</button>
+    </div>
+    <div id="answer"></div>
+  </div>
+</main>
+<footer class="wrap">Pipeline refreshes daily via GitHub Actions · Demo data is precomputed in demo.json ·
+  Full API: clone the repo and run <code>uvicorn app.api:app</code></footer>
+<script>
+const fmt = n => "₹" + Math.round(n).toLocaleString("en-IN");
+let demo = null;
+async function load() {
+  demo = await (await fetch("demo.json")).json();
+  const kpis = [
+    ["Total orders", demo.total_orders], ["Completed", demo.completed_orders],
+    ["Total revenue", fmt(demo.total_revenue)], ["Return rate", demo.return_rate_pct + "%"],
+    ["Quality checks", demo.quality.passed ? "Passed" : "Failed"],
+    ["Quarantined rows", demo.quality.quarantined_rows],
+  ];
+  document.getElementById("kpis").innerHTML = kpis.map(([l, v]) =>
+    `<div class="card"><div class="label">${l}</div><div class="value">${v}</div></div>`).join("");
+  const max = Math.max(...demo.revenue_by_category.map(r => r.revenue));
+  document.getElementById("chart").innerHTML = demo.revenue_by_category.map(r =>
+    `<div class="bar-row"><span>${r.name}</span><div class="bar"><i style="width:${100 * r.revenue / max}%"></i></div><span>${fmt(r.revenue)}</span></div>`).join("");
+}
+function facts() {
+  const f = [`Total orders ${demo.total_orders}, completed ${demo.completed_orders}, total revenue ${fmt(demo.total_revenue)}, return rate ${demo.return_rate_pct} percent.`];
+  demo.revenue_by_category.forEach(r => f.push(`Category ${r.name}: ${r.orders} orders, ${r.units} units, revenue ${fmt(r.revenue)}, ${r.returns} returns.`));
+  demo.revenue_by_region.forEach(r => f.push(`Region ${r.name}: ${r.orders} orders, revenue ${fmt(r.revenue)}, ${r.returns} returns.`));
+  f.push("Returns are accepted within 30 days of delivery for a full refund. Refunds are processed within 5 business days.");
+  f.push("Standard delivery takes 3 to 5 business days. Express delivery in North and West regions takes 1 to 2 business days.");
+  return f;
+}
+async function ask() {
+  const q = document.getElementById("q").value.trim();
+  const box = document.getElementById("answer");
+  box.textContent = "Searching…";
+  try {  // live backend when running locally / Docker
+    const r = await fetch("/ask", {method: "POST", headers: {"Content-Type": "application/json"},
+                                   body: JSON.stringify({question: q})});
+    if (!r.ok) throw 0;
+    const d = await r.json();
+    box.innerHTML = d.answer + `<div class="cite">Sources: ${d.citations.map(c => c.source).join(" · ")}</div>`;
+  } catch {  // GitHub Pages: answer from precomputed demo facts
+    const words = q.toLowerCase().match(/[a-z0-9]+/g) || [];
+    const ranked = facts().map(t => [words.filter(w => t.toLowerCase().includes(w)).length, t])
+                           .sort((a, b) => b[0] - a[0]).filter(x => x[0] > 0).slice(0, 2);
+    box.innerHTML = ranked.length
+      ? ranked.map(([, t], i) => `${t} [${i + 1}]`).join(" ") +
+        `<div class="cite">Sources: gold layer demo data · company docs</div>`
+      : "No matching information in the knowledge base.";
+  }
+}
+document.getElementById("go").onclick = ask;
+document.getElementById("q").addEventListener("keydown", e => e.key === "Enter" && ask());
+load().then(ask);
+</script>
+</body>
+</html>

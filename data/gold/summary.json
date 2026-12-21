@@ -1,0 +1,179 @@
+{
+  "generated_at": "2026-12-21T10:32:45.029042+00:00",
+  "total_orders": 240,
+  "completed_orders": 212,
+  "total_revenue": 6463162.71,
+  "return_rate_pct": 6.67,
+  "revenue_by_category": [
+    {
+      "name": "Electronics",
+      "orders": 50,
+      "units": 129,
+      "revenue": 4635283.68,
+      "returns": 6
+    },
+    {
+      "name": "Home",
+      "orders": 48,
+      "units": 115,
+      "revenue": 911439.39,
+      "returns": 2
+    },
+    {
+      "name": "Sports",
+      "orders": 54,
+      "units": 140,
+      "revenue": 606240.62,
+      "returns": 6
+    },
+    {
+      "name": "Fashion",
+      "orders": 37,
+      "units": 77,
+      "revenue": 158343.36,
+      "returns": 1
+    },
+    {
+      "name": "Books",
+      "orders": 51,
+      "units": 131,
+      "revenue": 151855.66,
+      "returns": 1
+    }
+  ],
+  "revenue_by_region": [
+    {
+      "name": "South",
+      "orders": 38,
+      "units": 101,
+      "revenue": 1547786.03,
+      "returns": 2
+    },
+    {
+      "name": "North",
+      "orders": 50,
+      "units": 125,
+      "revenue": 1402048.79,
+      "returns": 1
+    },
+    {
+      "name": "East",
+      "orders": 47,
+      "units": 119,
+      "revenue": 1325776.9,
+      "returns": 0
+    },
+    {
+      "name": "West",
+      "orders": 51,
+      "units": 123,
+      "revenue": 1201839.02,
+      "returns": 7
+    },
+    {
+      "name": "Central",
+      "orders": 54,
+      "units": 124,
+      "revenue": 985711.97,
+      "returns": 6
+    }
+  ],
+  "revenue_by_month": [
+    {
+      "name": "2026-01",
+      "orders": 22,
+      "units": 56,
+      "revenue": 377853.78,
+      "returns": 1
+    },
+    {
+      "name": "2026-02",
+      "orders": 13,
+      "units": 33,
+      "revenue": 428354.95,
+      "returns": 0
+    },
+    {
+      "name": "2026-03",
+      "orders": 24,
+      "units": 61,
+      "revenue": 634579.37,
+      "returns": 1
+    },
+    {
+      "name": "2026-04",
+      "orders": 16,
+      "units": 47,
+      "revenue": 822928.69,
+      "returns": 2
+    },
+    {
+      "name": "2026-05",
+      "orders": 15,
+      "units": 33,
+      "revenue": 187186.09,
+      "returns": 1
+    },
+    {
+      "name": "2026-06",
+      "orders": 18,
+      "units": 39,
+      "revenue": 338130.42,
+      "returns": 1
+    },
+    {
+      "name": "2026-07",
+      "orders": 12,
+      "units": 32,
+      "revenue": 95107.57,
+      "returns": 2
+    },
+    {
+      "name": "2026-08",
+      "orders": 25,
+      "units": 56,
+      "revenue": 813572.29,
+      "returns": 4
+    },
+    {
+      "name": "2026-09",
+      "orders": 23,
+      "units": 48,
+      "revenue": 750296.89,
+      "returns": 2
+    },
+    {
+      "name": "2026-10",
+      "orders": 31,
+      "units": 80,
+      "revenue": 1026057.64,
+      "returns": 0
+    },
+    {
+      "name": "2026-11",
+      "orders": 16,
+      "units": 40,
+      "revenue": 414097.36,
+      "returns": 1
+    },
+    {
+      "name": "2026-12",
+      "orders": 25,
+      "units": 67,
+      "revenue": 574997.66,
+      "returns": 1
+    }
+  ],
+  "quality": {
+    "bronze_rows": 243,
+    "silver_rows": 240,
+    "quarantined_rows": 3,
+    "checks": {
+      "no_duplicate_order_ids": true,
+      "all_statuses_valid": true,
+      "revenue_only_on_completed": true,
+      "no_negative_prices": true
+    },
+    "passed": true
+  }
+}
