@@ -9,7 +9,7 @@
     "unit_price": "16859.72",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-22T09:24:26.444301+00:00",
+    "_ingested_at": "2026-12-23T08:59:09.464857+00:00",
     "_row_hash": "fa4cd777e50e728c",
     "_reason": "duplicate order_id"
   },
@@ -23,7 +23,7 @@
     "unit_price": "367.65",
     "status": "unknown",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-22T09:24:26.444301+00:00",
+    "_ingested_at": "2026-12-23T08:59:09.464857+00:00",
     "_row_hash": "a284c27847ab9dc4",
     "_reason": "invalid field"
   },
@@ -37,7 +37,7 @@
     "unit_price": "595.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-22T09:24:26.444301+00:00",
+    "_ingested_at": "2026-12-23T08:59:09.464857+00:00",
     "_row_hash": "964213ca2e3d8f58",
     "_reason": "invalid field"
   }
