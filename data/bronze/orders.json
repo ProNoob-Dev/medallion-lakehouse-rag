@@ -9,7 +9,7 @@
     "unit_price": "16859.72",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fa4cd777e50e728c"
   },
   {
@@ -22,7 +22,7 @@
     "unit_price": "367.65",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "88201acca87d92b5"
   },
   {
@@ -35,7 +35,7 @@
     "unit_price": "595.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "66c635b11f916d0a"
   },
   {
@@ -48,7 +48,7 @@
     "unit_price": "18214.76",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a7ab1a6fbf292acf"
   },
   {
@@ -61,7 +61,7 @@
     "unit_price": "12757.17",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d35819a029f5d429"
   },
   {
@@ -74,7 +74,7 @@
     "unit_price": "11697.02",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "37ad6f6c9724e084"
   },
   {
@@ -87,7 +87,7 @@
     "unit_price": "1389.27",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8f49f17e54c170df"
   },
   {
@@ -100,7 +100,7 @@
     "unit_price": "43538.88",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b8b2c925e9a9d417"
   },
   {
@@ -113,7 +113,7 @@
     "unit_price": "3240.09",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "3d55f7a424ddede7"
   },
   {
@@ -126,7 +126,7 @@
     "unit_price": "3579.76",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "27f8017b3d881fa3"
   },
   {
@@ -139,7 +139,7 @@
     "unit_price": "27756.97",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5ae179865da301d7"
   },
   {
@@ -152,7 +152,7 @@
     "unit_price": "1791.43",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9d5bd1e709f36572"
   },
   {
@@ -165,7 +165,7 @@
     "unit_price": "3860.56",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7e1f75a57c150271"
   },
   {
@@ -178,7 +178,7 @@
     "unit_price": "362.64",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ff18b354dfb7ac85"
   },
   {
@@ -191,7 +191,7 @@
     "unit_price": "37704.22",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b372ac20db932558"
   },
   {
@@ -204,7 +204,7 @@
     "unit_price": "6943.42",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9127f7cdddffc1ed"
   },
   {
@@ -217,7 +217,7 @@
     "unit_price": "2623.92",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "64dc7b3bda81d1ce"
   },
   {
@@ -230,7 +230,7 @@
     "unit_price": "13095.62",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "54b0c69cb53cfa81"
   },
   {
@@ -243,7 +243,7 @@
     "unit_price": "1169.88",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ea63215dbbf91139"
   },
   {
@@ -256,7 +256,7 @@
     "unit_price": "400.36",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "cce09a604bc1c39f"
   },
   {
@@ -269,7 +269,7 @@
     "unit_price": "1558.11",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "58230e57a984d3f5"
   },
   {
@@ -282,7 +282,7 @@
     "unit_price": "85481.14",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4e6ca9db8366d104"
   },
   {
@@ -295,7 +295,7 @@
     "unit_price": "1482.31",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1a4f76ebf21511bc"
   },
   {
@@ -308,7 +308,7 @@
     "unit_price": "3602.05",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4d3b63a366ed2918"
   },
   {
@@ -321,7 +321,7 @@
     "unit_price": "326.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b9fcc1db984a3bbf"
   },
   {
@@ -334,7 +334,7 @@
     "unit_price": "1752.15",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a65c91d1e27d5869"
   },
   {
@@ -347,7 +347,7 @@
     "unit_price": "636.4",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a85c801604b0ce01"
   },
   {
@@ -360,7 +360,7 @@
     "unit_price": "4465.35",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ef5a036023bb63dd"
   },
   {
@@ -373,7 +373,7 @@
     "unit_price": "66897.16",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "04793c42bba41ae8"
   },
   {
@@ -386,7 +386,7 @@
     "unit_price": "16914.5",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6d39cc7458f7f16f"
   },
   {
@@ -399,7 +399,7 @@
     "unit_price": "884.65",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "2e54f06db4f3f4f0"
   },
   {
@@ -412,7 +412,7 @@
     "unit_price": "46278.5",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c2496e0ec7f93ee8"
   },
   {
@@ -425,7 +425,7 @@
     "unit_price": "2944.95",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "aaaffd78bd0ced9c"
   },
   {
@@ -438,7 +438,7 @@
     "unit_price": "2222.02",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e251b1dcf23ab9cb"
   },
   {
@@ -451,7 +451,7 @@
     "unit_price": "9858.05",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f6b9cf649a1f0b75"
   },
   {
@@ -464,7 +464,7 @@
     "unit_price": "1731.42",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ff49d1a1d4d5443c"
   },
   {
@@ -477,7 +477,7 @@
     "unit_price": "85034.67",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "238f7b732cd53996"
   },
   {
@@ -490,7 +490,7 @@
     "unit_price": "1382.27",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "58c44467b8809345"
   },
   {
@@ -503,7 +503,7 @@
     "unit_price": "6117.05",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7af9e4c16783fd7a"
   },
   {
@@ -516,7 +516,7 @@
     "unit_price": "9430.04",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "567289167aa75fce"
   },
   {
@@ -529,7 +529,7 @@
     "unit_price": "16257.81",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8ad5f6053a0143f6"
   },
   {
@@ -542,7 +542,7 @@
     "unit_price": "75867.32",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4259f78e7a266c0d"
   },
   {
@@ -555,7 +555,7 @@
     "unit_price": "1876.16",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a3777db095c2746b"
   },
   {
@@ -568,7 +568,7 @@
     "unit_price": "1724.57",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "64609d984f040f42"
   },
   {
@@ -581,7 +581,7 @@
     "unit_price": "3990.48",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e0e52bd61ccc7eea"
   },
   {
@@ -594,7 +594,7 @@
     "unit_price": "5300.38",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "726341d5fccfa0fc"
   },
   {
@@ -607,7 +607,7 @@
     "unit_price": "8544.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "62e0aa5d70b34466"
   },
   {
@@ -620,7 +620,7 @@
     "unit_price": "2433.04",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "bb825ba454c70451"
   },
   {
@@ -633,7 +633,7 @@
     "unit_price": "5498.08",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fc2846a8d247e10a"
   },
   {
@@ -646,7 +646,7 @@
     "unit_price": "9770.58",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9fc08c0396227185"
   },
   {
@@ -659,7 +659,7 @@
     "unit_price": "2960.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e9f4de6ec2a57cdd"
   },
   {
@@ -672,7 +672,7 @@
     "unit_price": "21962.69",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9749afa28f95b7dd"
   },
   {
@@ -685,7 +685,7 @@
     "unit_price": "10001.49",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "aa095b97edaa4357"
   },
   {
@@ -698,7 +698,7 @@
     "unit_price": "10287.92",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "3626fe8e80aab204"
   },
   {
@@ -711,7 +711,7 @@
     "unit_price": "861.38",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a9107c2f0a8d53dd"
   },
   {
@@ -724,7 +724,7 @@
     "unit_price": "5961.37",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4d7770eddc3d5644"
   },
   {
@@ -737,7 +737,7 @@
     "unit_price": "5653.06",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e95a0e4dd9051ff8"
   },
   {
@@ -750,7 +750,7 @@
     "unit_price": "10102.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "71331ce4008137ca"
   },
   {
@@ -763,7 +763,7 @@
     "unit_price": "10255.57",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "77161209afe25673"
   },
   {
@@ -776,7 +776,7 @@
     "unit_price": "745.97",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1237ea8bb27bfb02"
   },
   {
@@ -789,7 +789,7 @@
     "unit_price": "994.89",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e8a304a24e8c237f"
   },
   {
@@ -802,7 +802,7 @@
     "unit_price": "1295.52",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "83be2f3c2b302d12"
   },
   {
@@ -815,7 +815,7 @@
     "unit_price": "608.91",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "624f94da1e77f0ab"
   },
   {
@@ -828,7 +828,7 @@
     "unit_price": "8905.91",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5ab1dcc5f66d3b03"
   },
   {
@@ -841,7 +841,7 @@
     "unit_price": "8968.53",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "132a6b18d672689a"
   },
   {
@@ -854,7 +854,7 @@
     "unit_price": "9267.56",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "49c713cabea38a88"
   },
   {
@@ -867,7 +867,7 @@
     "unit_price": "85752.37",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0f862c5a31e4630e"
   },
   {
@@ -880,7 +880,7 @@
     "unit_price": "1813.97",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "2ca57b6fee106944"
   },
   {
@@ -893,7 +893,7 @@
     "unit_price": "6415.78",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "77644c84e5052d01"
   },
   {
@@ -906,7 +906,7 @@
     "unit_price": "32174.31",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a69ac28c58ad9a1a"
   },
   {
@@ -919,7 +919,7 @@
     "unit_price": "788.03",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "45031ad005e96084"
   },
   {
@@ -932,7 +932,7 @@
     "unit_price": "900.06",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "05dbeb11cbe72ba3"
   },
   {
@@ -945,7 +945,7 @@
     "unit_price": "30381.08",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9b41cfd1f2ea3f7c"
   },
   {
@@ -958,7 +958,7 @@
     "unit_price": "5086.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a522da377844fac2"
   },
   {
@@ -971,7 +971,7 @@
     "unit_price": "8467.85",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "14ed3170ebda7195"
   },
   {
@@ -984,7 +984,7 @@
     "unit_price": "350.11",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ef8e2d7913002578"
   },
   {
@@ -997,7 +997,7 @@
     "unit_price": "2430.94",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "aa37581fcd8ae47c"
   },
   {
@@ -1010,7 +1010,7 @@
     "unit_price": "4913.95",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "87f198211f0b74d1"
   },
   {
@@ -1023,7 +1023,7 @@
     "unit_price": "85716.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4db350c1c09bab77"
   },
   {
@@ -1036,7 +1036,7 @@
     "unit_price": "61903.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c0e7709f7a0d5208"
   },
   {
@@ -1049,7 +1049,7 @@
     "unit_price": "3225.52",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b7ee3a1e2be5d38f"
   },
   {
@@ -1062,7 +1062,7 @@
     "unit_price": "83954.41",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d2aec0b883e1b024"
   },
   {
@@ -1075,7 +1075,7 @@
     "unit_price": "1377.25",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "3e12602f1c1d7fd3"
   },
   {
@@ -1088,7 +1088,7 @@
     "unit_price": "1157.94",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "cb1b0cb10170d4fb"
   },
   {
@@ -1101,7 +1101,7 @@
     "unit_price": "74897.13",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "706d92b8d45f515c"
   },
   {
@@ -1114,7 +1114,7 @@
     "unit_price": "2888.21",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c11287890bea4e40"
   },
   {
@@ -1127,7 +1127,7 @@
     "unit_price": "6701.95",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "2428109e0090c807"
   },
   {
@@ -1140,7 +1140,7 @@
     "unit_price": "13258.98",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fb203f72b0adbbf3"
   },
   {
@@ -1153,7 +1153,7 @@
     "unit_price": "5144.34",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "65e0698dcbdaffd4"
   },
   {
@@ -1166,7 +1166,7 @@
     "unit_price": "8850.07",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "80445b7a9bfdc11b"
   },
   {
@@ -1179,7 +1179,7 @@
     "unit_price": "3846.93",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "20bbdf665c199227"
   },
   {
@@ -1192,7 +1192,7 @@
     "unit_price": "1626.28",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7edb4cd952beb9d5"
   },
   {
@@ -1205,7 +1205,7 @@
     "unit_price": "2628.67",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7ec21fc45d14ef03"
   },
   {
@@ -1218,7 +1218,7 @@
     "unit_price": "2999.8",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "519e1fa946938b51"
   },
   {
@@ -1231,7 +1231,7 @@
     "unit_price": "21279.98",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a29f7f58e5a72a84"
   },
   {
@@ -1244,7 +1244,7 @@
     "unit_price": "14712.51",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fda0625e8b5a80a2"
   },
   {
@@ -1257,7 +1257,7 @@
     "unit_price": "10706.87",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "94545a55c94e4ce9"
   },
   {
@@ -1270,7 +1270,7 @@
     "unit_price": "13718.95",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "32b70393bf7ad2c6"
   },
   {
@@ -1283,7 +1283,7 @@
     "unit_price": "14491.82",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d2b32e74fbfa5da5"
   },
   {
@@ -1296,7 +1296,7 @@
     "unit_price": "1110.19",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f413d4d2d2a092cd"
   },
   {
@@ -1309,7 +1309,7 @@
     "unit_price": "89482.04",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "123787caa8e6f185"
   },
   {
@@ -1322,7 +1322,7 @@
     "unit_price": "4723.94",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4988c951ce8963cc"
   },
   {
@@ -1335,7 +1335,7 @@
     "unit_price": "1296.34",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9f72c8daa16cd1f7"
   },
   {
@@ -1348,7 +1348,7 @@
     "unit_price": "1578.39",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7da45317df2da540"
   },
   {
@@ -1361,7 +1361,7 @@
     "unit_price": "1809.67",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4fd7ae657a9acb32"
   },
   {
@@ -1374,7 +1374,7 @@
     "unit_price": "13880.49",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "19672637d5acc78e"
   },
   {
@@ -1387,7 +1387,7 @@
     "unit_price": "1179.21",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5754b339e42f32e0"
   },
   {
@@ -1400,7 +1400,7 @@
     "unit_price": "9046.15",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "527855c4ffbfb6b5"
   },
   {
@@ -1413,7 +1413,7 @@
     "unit_price": "14156.34",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "12c8772e2440ae6a"
   },
   {
@@ -1426,7 +1426,7 @@
     "unit_price": "7450.53",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c77c4cf878015253"
   },
   {
@@ -1439,7 +1439,7 @@
     "unit_price": "89962.66",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "bbd6663ff0a140eb"
   },
   {
@@ -1452,7 +1452,7 @@
     "unit_price": "13765.27",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4ba3d4317ade1127"
   },
   {
@@ -1465,7 +1465,7 @@
     "unit_price": "825.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "27b4959d898ca6b3"
   },
   {
@@ -1478,7 +1478,7 @@
     "unit_price": "61318.6",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "936e7c3662f54ad3"
   },
   {
@@ -1491,7 +1491,7 @@
     "unit_price": "780.89",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "af86aabe700c13ac"
   },
   {
@@ -1504,7 +1504,7 @@
     "unit_price": "4366.18",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "82995fac07f9c78a"
   },
   {
@@ -1517,7 +1517,7 @@
     "unit_price": "3291.31",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "eb2b97c419577e66"
   },
   {
@@ -1530,7 +1530,7 @@
     "unit_price": "14604.26",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d3f3ccd6166c4f48"
   },
   {
@@ -1543,7 +1543,7 @@
     "unit_price": "2984.13",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "37cc65759a2f4f05"
   },
   {
@@ -1556,7 +1556,7 @@
     "unit_price": "48253.12",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "58b8dc4e2b1a48f9"
   },
   {
@@ -1569,7 +1569,7 @@
     "unit_price": "4081.43",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b89e83062851e4cc"
   },
   {
@@ -1582,7 +1582,7 @@
     "unit_price": "810.78",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4092c51ad39527a2"
   },
   {
@@ -1595,7 +1595,7 @@
     "unit_price": "13018.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6e46d3df526930e2"
   },
   {
@@ -1608,7 +1608,7 @@
     "unit_price": "4770.31",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8711cc305556d947"
   },
   {
@@ -1621,7 +1621,7 @@
     "unit_price": "4351.06",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e572936206afaec9"
   },
   {
@@ -1634,7 +1634,7 @@
     "unit_price": "7580.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "642f4df2b0bfbaff"
   },
   {
@@ -1647,7 +1647,7 @@
     "unit_price": "1145.71",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f6bd56b55b19b945"
   },
   {
@@ -1660,7 +1660,7 @@
     "unit_price": "4015.86",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9b735936fe9de4bd"
   },
   {
@@ -1673,7 +1673,7 @@
     "unit_price": "1916.45",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "3d99326d10b8e9fb"
   },
   {
@@ -1686,7 +1686,7 @@
     "unit_price": "6458.15",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0e148a3abd8a2f39"
   },
   {
@@ -1699,7 +1699,7 @@
     "unit_price": "2495.55",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fbf9847f5427155b"
   },
   {
@@ -1712,7 +1712,7 @@
     "unit_price": "36860.49",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8d790a05149bf166"
   },
   {
@@ -1725,7 +1725,7 @@
     "unit_price": "341.14",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8ce5fee4c902bff3"
   },
   {
@@ -1738,7 +1738,7 @@
     "unit_price": "616.94",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a6e4fc434ab8c410"
   },
   {
@@ -1751,7 +1751,7 @@
     "unit_price": "6904.06",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b24fdd578bd5c1fc"
   },
   {
@@ -1764,7 +1764,7 @@
     "unit_price": "4784.62",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e3ccbc9e16b3f858"
   },
   {
@@ -1777,7 +1777,7 @@
     "unit_price": "5917.19",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6263638fb5110aed"
   },
   {
@@ -1790,7 +1790,7 @@
     "unit_price": "8618.16",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6e5a6bd676c53102"
   },
   {
@@ -1803,7 +1803,7 @@
     "unit_price": "56599.52",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "04d48af5808fdd9a"
   },
   {
@@ -1816,7 +1816,7 @@
     "unit_price": "1889.2",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "ad35ad9ab2cf2e92"
   },
   {
@@ -1829,7 +1829,7 @@
     "unit_price": "787.09",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6f2fe3b0fdfe05ba"
   },
   {
@@ -1842,7 +1842,7 @@
     "unit_price": "4236.13",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "73619ca432a19781"
   },
   {
@@ -1855,7 +1855,7 @@
     "unit_price": "9642.78",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4bde5aceb2b173cd"
   },
   {
@@ -1868,7 +1868,7 @@
     "unit_price": "905.36",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "458f9fe3c912aaa2"
   },
   {
@@ -1881,7 +1881,7 @@
     "unit_price": "8892.03",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d6dd2db76251cf34"
   },
   {
@@ -1894,7 +1894,7 @@
     "unit_price": "9406.34",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a15f1f812d01da0b"
   },
   {
@@ -1907,7 +1907,7 @@
     "unit_price": "9842.82",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "76aeaea1f8c2b26e"
   },
   {
@@ -1920,7 +1920,7 @@
     "unit_price": "24957.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1bd82a550b64bf77"
   },
   {
@@ -1933,7 +1933,7 @@
     "unit_price": "8898.97",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "8a740eb0aecfdadc"
   },
   {
@@ -1946,7 +1946,7 @@
     "unit_price": "2484.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6a0303995be05709"
   },
   {
@@ -1959,7 +1959,7 @@
     "unit_price": "771.48",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "95dbf4b305eec426"
   },
   {
@@ -1972,7 +1972,7 @@
     "unit_price": "9298.17",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b7bcfbc76698dc21"
   },
   {
@@ -1985,7 +1985,7 @@
     "unit_price": "3137.72",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d75f1a85852e5499"
   },
   {
@@ -1998,7 +1998,7 @@
     "unit_price": "1746.74",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d4d3483d8f684cdc"
   },
   {
@@ -2011,7 +2011,7 @@
     "unit_price": "1092.11",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6da757d2b2410fcd"
   },
   {
@@ -2024,7 +2024,7 @@
     "unit_price": "734.8",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fcf480c26e957d48"
   },
   {
@@ -2037,7 +2037,7 @@
     "unit_price": "1599.43",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "51adddace8602a58"
   },
   {
@@ -2050,7 +2050,7 @@
     "unit_price": "66814.65",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "52a73fedac860bd6"
   },
   {
@@ -2063,7 +2063,7 @@
     "unit_price": "1724.14",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7f33cc2c0ddb9a4d"
   },
   {
@@ -2076,7 +2076,7 @@
     "unit_price": "32378.5",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "67f1213c1b254fb0"
   },
   {
@@ -2089,7 +2089,7 @@
     "unit_price": "2213.07",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "82fad825b042918f"
   },
   {
@@ -2102,7 +2102,7 @@
     "unit_price": "11957.51",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "d4c19e9abd992a9c"
   },
   {
@@ -2115,7 +2115,7 @@
     "unit_price": "1797.56",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "98d7d6ead7a2120d"
   },
   {
@@ -2128,7 +2128,7 @@
     "unit_price": "3399.23",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a32e62588ebf1d77"
   },
   {
@@ -2141,7 +2141,7 @@
     "unit_price": "918.54",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "60212887f69aed65"
   },
   {
@@ -2154,7 +2154,7 @@
     "unit_price": "10148.19",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f559d23ebe5ab20a"
   },
   {
@@ -2167,7 +2167,7 @@
     "unit_price": "3774.8",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e4d1606367aba784"
   },
   {
@@ -2180,7 +2180,7 @@
     "unit_price": "2074.51",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0668874203ce4227"
   },
   {
@@ -2193,7 +2193,7 @@
     "unit_price": "56763.57",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1f985a9ba5f341f5"
   },
   {
@@ -2206,7 +2206,7 @@
     "unit_price": "5459.04",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "997f3cc08268d114"
   },
   {
@@ -2219,7 +2219,7 @@
     "unit_price": "3833.36",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e45d1ccf4cba89d5"
   },
   {
@@ -2232,7 +2232,7 @@
     "unit_price": "43558.89",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fba255e85702a925"
   },
   {
@@ -2245,7 +2245,7 @@
     "unit_price": "13284.13",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e4a5eae43c376f0d"
   },
   {
@@ -2258,7 +2258,7 @@
     "unit_price": "1390.49",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a9e1706c1aaa5c4a"
   },
   {
@@ -2271,7 +2271,7 @@
     "unit_price": "3712.66",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5abf41cf9f29040c"
   },
   {
@@ -2284,7 +2284,7 @@
     "unit_price": "910.47",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0eacc27eb22e3227"
   },
   {
@@ -2297,7 +2297,7 @@
     "unit_price": "29602.01",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "68d69986b2806e6c"
   },
   {
@@ -2310,7 +2310,7 @@
     "unit_price": "5511.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "360902ce31fe6019"
   },
   {
@@ -2323,7 +2323,7 @@
     "unit_price": "1750.18",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "440d8e1df64bfb30"
   },
   {
@@ -2336,7 +2336,7 @@
     "unit_price": "53737.97",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "dfc296a108e07bdb"
   },
   {
@@ -2349,7 +2349,7 @@
     "unit_price": "2048.98",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4eab07945abce03a"
   },
   {
@@ -2362,7 +2362,7 @@
     "unit_price": "2734.84",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "dca9ec8d1d5c508f"
   },
   {
@@ -2375,7 +2375,7 @@
     "unit_price": "798.52",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fc0e46d1c4e0b5e4"
   },
   {
@@ -2388,7 +2388,7 @@
     "unit_price": "1829.66",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "bd5b392a24f0f111"
   },
   {
@@ -2401,7 +2401,7 @@
     "unit_price": "1279.75",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7311b0e802b7dcf3"
   },
   {
@@ -2414,7 +2414,7 @@
     "unit_price": "62895.35",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "2e07f7a0291960cb"
   },
   {
@@ -2427,7 +2427,7 @@
     "unit_price": "321.92",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "656ae0e1379c142f"
   },
   {
@@ -2440,7 +2440,7 @@
     "unit_price": "4862.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f566a6c26e5017db"
   },
   {
@@ -2453,7 +2453,7 @@
     "unit_price": "57274.71",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "59563d983a677737"
   },
   {
@@ -2466,7 +2466,7 @@
     "unit_price": "3485.66",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0247fa2a3af61bc1"
   },
   {
@@ -2479,7 +2479,7 @@
     "unit_price": "2769.47",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "476d6ce4e7329398"
   },
   {
@@ -2492,7 +2492,7 @@
     "unit_price": "2136.54",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "991a7b9e0cf12dd4"
   },
   {
@@ -2505,7 +2505,7 @@
     "unit_price": "7975.58",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a3b5c6433e1ebabe"
   },
   {
@@ -2518,7 +2518,7 @@
     "unit_price": "26418.64",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "318d60986b8d56dc"
   },
   {
@@ -2531,7 +2531,7 @@
     "unit_price": "1849.14",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "bbfa4328c3f6ee2e"
   },
   {
@@ -2544,7 +2544,7 @@
     "unit_price": "6576.54",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a4a4d71853225aa8"
   },
   {
@@ -2557,7 +2557,7 @@
     "unit_price": "2787.2",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5fe122e05f2fd606"
   },
   {
@@ -2570,7 +2570,7 @@
     "unit_price": "3629.18",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "16a4f968658c1629"
   },
   {
@@ -2583,7 +2583,7 @@
     "unit_price": "61262.99",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5bfa1df506fd4fc1"
   },
   {
@@ -2596,7 +2596,7 @@
     "unit_price": "524.52",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "25c156dd777d41a0"
   },
   {
@@ -2609,7 +2609,7 @@
     "unit_price": "854.74",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f4f5b001c6d2ac75"
   },
   {
@@ -2622,7 +2622,7 @@
     "unit_price": "3369.89",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "6a76f434892394ad"
   },
   {
@@ -2635,7 +2635,7 @@
     "unit_price": "7785.61",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b29aaa6e164b01e9"
   },
   {
@@ -2648,7 +2648,7 @@
     "unit_price": "1770.4",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "30af88f425b2856d"
   },
   {
@@ -2661,7 +2661,7 @@
     "unit_price": "3135.6",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "06abb77ddd0802c2"
   },
   {
@@ -2674,7 +2674,7 @@
     "unit_price": "14211.27",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "607eed8e520b51bd"
   },
   {
@@ -2687,7 +2687,7 @@
     "unit_price": "5218.27",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5ea78d03262e4f8c"
   },
   {
@@ -2700,7 +2700,7 @@
     "unit_price": "76328.98",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1cb9a1dd449c5ac1"
   },
   {
@@ -2713,7 +2713,7 @@
     "unit_price": "3913.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9a78c57dcc7a52e4"
   },
   {
@@ -2726,7 +2726,7 @@
     "unit_price": "1701.93",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "574b7ac1b085ade2"
   },
   {
@@ -2739,7 +2739,7 @@
     "unit_price": "741.07",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "7b55a7a169d92026"
   },
   {
@@ -2752,7 +2752,7 @@
     "unit_price": "1463.24",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "3d7753017aa191bb"
   },
   {
@@ -2765,7 +2765,7 @@
     "unit_price": "1492.38",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "79e29480ad532243"
   },
   {
@@ -2778,7 +2778,7 @@
     "unit_price": "20920.68",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "60a342eb1d1fbeb2"
   },
   {
@@ -2791,7 +2791,7 @@
     "unit_price": "901.82",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b242e838cd44e844"
   },
   {
@@ -2804,7 +2804,7 @@
     "unit_price": "3709.1",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "1ec7167a07d3166c"
   },
   {
@@ -2817,7 +2817,7 @@
     "unit_price": "34944.42",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "607ca98c0ceff2ce"
   },
   {
@@ -2830,7 +2830,7 @@
     "unit_price": "782.95",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9293cd8cf9467ccd"
   },
   {
@@ -2843,7 +2843,7 @@
     "unit_price": "8902.59",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "9d8aa3672b0dad66"
   },
   {
@@ -2856,7 +2856,7 @@
     "unit_price": "837.33",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "946e4f9c9360791c"
   },
   {
@@ -2869,7 +2869,7 @@
     "unit_price": "2128.78",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "30623906d317b830"
   },
   {
@@ -2882,7 +2882,7 @@
     "unit_price": "5162.55",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "42c7beab69c5baea"
   },
   {
@@ -2895,7 +2895,7 @@
     "unit_price": "974.09",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "bb679f1eced4614e"
   },
   {
@@ -2908,7 +2908,7 @@
     "unit_price": "1974.64",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "4f4b931ed16b5e9c"
   },
   {
@@ -2921,7 +2921,7 @@
     "unit_price": "3773.85",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "e42c847560f6b6b1"
   },
   {
@@ -2934,7 +2934,7 @@
     "unit_price": "10165.4",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "b2e945fa05121140"
   },
   {
@@ -2947,7 +2947,7 @@
     "unit_price": "1726.6",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "236b3ad294123182"
   },
   {
@@ -2960,7 +2960,7 @@
     "unit_price": "3875.65",
     "status": "cancelled",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "950b98e46cee23d8"
   },
   {
@@ -2973,7 +2973,7 @@
     "unit_price": "42733.84",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c51c24d392780d6f"
   },
   {
@@ -2986,7 +2986,7 @@
     "unit_price": "1622.25",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "5a9e026213aeac96"
   },
   {
@@ -2999,7 +2999,7 @@
     "unit_price": "1677.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "00f837f6944da207"
   },
   {
@@ -3012,7 +3012,7 @@
     "unit_price": "1576.32",
     "status": "returned",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "917af672cf30f052"
   },
   {
@@ -3025,7 +3025,7 @@
     "unit_price": "6810.26",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "81dffda7b0f67eac"
   },
   {
@@ -3038,7 +3038,7 @@
     "unit_price": "1627.65",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a3fcb24f63219f2c"
   },
   {
@@ -3051,7 +3051,7 @@
     "unit_price": "7233.14",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a5c1cdb3fbd17452"
   },
   {
@@ -3064,7 +3064,7 @@
     "unit_price": "1265.5",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "f6288cd27b45df7f"
   },
   {
@@ -3077,7 +3077,7 @@
     "unit_price": "1602.14",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "0f5c64281860c86c"
   },
   {
@@ -3090,7 +3090,7 @@
     "unit_price": "79625.61",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "849181e06f062e34"
   },
   {
@@ -3103,7 +3103,7 @@
     "unit_price": "1695.5",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c8dd4228cdda10b1"
   },
   {
@@ -3116,7 +3116,7 @@
     "unit_price": "14227.0",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "c58322f45ceaa266"
   },
   {
@@ -3129,7 +3129,7 @@
     "unit_price": "16859.72",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "fa4cd777e50e728c"
   },
   {
@@ -3142,7 +3142,7 @@
     "unit_price": "367.65",
     "status": "unknown",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "a284c27847ab9dc4"
   },
   {
@@ -3155,7 +3155,7 @@
     "unit_price": "595.79",
     "status": "completed",
     "_source": "orders.csv",
-    "_ingested_at": "2026-12-25T09:21:40.995645+00:00",
+    "_ingested_at": "2026-12-26T08:55:41.899586+00:00",
     "_row_hash": "964213ca2e3d8f58"
   }
 ]
